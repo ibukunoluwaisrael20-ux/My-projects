@@ -1,1 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ibukunoluwa Israel - My Portfolio</title>
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f0f2f5;
+  text-align: center;
+}
+header {
+  background: #4f46e5;
+  color: white;
+  padding: 50px 20px;
+}
+header h1 { font-size: 38px; margin: 0; }
+header p { font-size: 18px; }
+.box {
+  background: white;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 15px;
+}
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+button:hover { background: #3730a3; }
+</style>
+</head>
+<body>
 
+<header>
+<h1>Hello! I'm Ibukunoluwa Israel 👋</h1>
+<p>I am learning HTML, CSS and JavaScript.</p>
+<p>I build websites, landing pages and portfolios.</p>
+<button onclick="sayHello()">Click Me!</button>
+<p id="msg"></p>
+</header>
+
+<div class="box">
+<h2>About Me</h2>
+<p>My name is Ibukunoluwa Israel. I am from Lagos, Nigeria.</p>
+<p>I love building websites and learning how computers work.</p>
+</div>
+
+<div class="box">
+<h2>My Skills</h2>
+<p>✅ HTML | ✅ CSS | ✅ JavaScript</p>
+<p>✅ GitHub | ✅ Web Design</p>
+</div>
+
+<div class="box">
+<h2>My Projects</h2>
+<p>1. My First Portfolio Website</p>
+<p>2. Landing Page Project - Coming Soon</p>
+<p>3. Calculator App - Coming Soon</p>
+</div>
+
+<div class="box">
+<h2>Contact Me</h2>
+<p>GitHub: ibukunoluwaisrael20-ux</p>
+<p>Location: Lagos, Nigeria</p>
+</div>
+
+<script>
+function sayHello() {
+  document.getElementById("msg").innerHTML = "Thank you for visiting my website! ❤️";
+}
+</script>
+
+</body>
+  </html>
